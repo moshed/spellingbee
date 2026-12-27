@@ -23,7 +23,7 @@ proves nothing. The exit code fails on any false positive.
 import argparse, json, os, pathlib, random, sys, urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-FN = "https://atqhfbaurrmivjarowco.supabase.co/functions/v1/wow-define"
+FN = "https://atqhfbaurrmivjarowco.supabase.co/functions/v1/wow/define"
 RARE_BELOW = 2.5
 
 
@@ -33,7 +33,9 @@ def ask(word, answer, reference, anon):
         payload["reference"] = reference
     req = urllib.request.Request(FN, data=json.dumps(payload).encode(), headers={
         "Content-Type": "application/json", "apikey": anon,
-        "Authorization": f"Bearer {anon}"})
+        "Authorization": f"Bearer {anon}",
+        # wow/define takes server jobs only since 2026-12-24 (WOW_JOB_TOKEN)
+        "x-job-token": os.environ.get("WOW_JOB_TOKEN", "")})
     try:
         with urllib.request.urlopen(req, timeout=90) as r:
             return json.load(r)

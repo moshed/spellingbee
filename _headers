@@ -1,0 +1,5 @@
+# Search engines: hide the pages.dev copy
+https://spellingbee-ag9.pages.dev/*
+  X-Robots-Tag: noindex
+https://:version.spellingbee-ag9.pages.dev/*
+  X-Robots-Tag: noindex

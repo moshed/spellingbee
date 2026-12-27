@@ -1,0 +1,9 @@
+# Hexicon
+
+> A hexagonal word game. Make as many words as you can using the yellow center letter. Share a link to play against friends.
+
+## Pages
+- [Hexicon](https://spellingbee.dancykier.com/): A hexagonal word game. Make as many words as you can using the yellow center letter. Share a link to play against friends.
+- [You're invited — World of Words](https://spellingbee.dancykier.com/i/)
+- [Wordbox — Support](https://spellingbee.dancykier.com/wordbox/)
+- [Wordbox — Privacy Policy](https://spellingbee.dancykier.com/wordbox/privacy)
